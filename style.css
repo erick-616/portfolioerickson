@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Bricolage Grotesque", sans-serif;
+    background-color: #F2F0EF;
+}
+
+header{
+    margin: 10px;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    align-items: center;
+    position:relative;
+    text-align: center;
+    padding-top: 5px;
+
+}
+
+ul{
+    display: flex;
+    gap: 10px;
+    font-size: 20px;
+}
+.nav-list{
+    justify-content: center;
+    list-style-type: none;
+    font-family: "Bricolage Grotesque", sans-serif;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+    
+
+}
+
+.nav-list a {
+    font-family: "Bricolage Grotesque", sans-serif;
+    text-decoration: none;
+    font-weight: 30px;
+    font-size: 25px;
+    justify-content: center;
+    color:#0a0a0a;
+    position: relative;
+    left: 150px;
+
+}
+
+.nav-list a:hover {
+    color:#ff7b00;
+    cursor: pointer;
+}
+
+
+
+.nav{
+    justify-content: center;
+    display: flex;
+}
+
+
+.social-icons{
+    text-align: center;
+    padding-top: 19px;
+    gap: 10px;
+    font-size: 24px;
+    display: flex;
+    transition: gap 0.2s ease; 
+    
+}
+
+
+
+.social-icons a i {
+    display: inline-block;
+    transition: transform 0.2s ease;
+
+    
+}
+
+.social-icons:hover{
+    gap: 20px;
+    
+}
+
+.social-icons a:hover i {
+    transform: scale(1.4); 
+    margin: 0 6px; 
+}
+
+.social-icons a{
+    text-decoration: none;
+    color: #111111;
+    transition: transform 0.2s ease, color 0.2s ease;
+    gap: 20px;
+    overflow: visible;
+    width: 44px;
+    height: 44px;
+}
+
+.social-icons a:hover{
+    color:#ffa600;
+    cursor: pointer;
+    transform: scale(1.3);
+    transition: transform 0.2s ease, color 0.2s ease;
+
+}
+
+
+.contato{
+    padding: 10px;
+    display: flex;
+    position: absolute;
+    right: 0px;
+    gap: 10px;
+    text-align: center;
+    align-items: center;
+}
+
+.contato .social-icons{
+    text-align: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+
+
+.section-1{
+    padding: 10px;
+    margin: 40px;
+    margin-top: 300px;
+}
+
+.main-desc{
+    font-size: 30px;
+    max-width: 900px;
+    align-items: center;    
+    gap: 10px;
+    display: flex;
+    
+}
+
+.main-desc h1{
+    margin: 0;
+}
+
+strong{
+    color:#ff7b00;
+}
+
+.azul{
+    color:rgb(0, 119, 255);
+}
+
+.laranja{
+    color: #f74e00;
+}
+
+.css-logo{
+    width: 100px;
+    height: auto;
+}
+.html-logo{
+    width: 130px;
+    height: auto;
+    position: relative;
+    bottom: 100px;
+}
+
+
+.sobremim{
+    padding: 10px;
+    margin: 40px;
+    margin-top: 200px;
+}
+
+.sobremim h1{
+    text-align: center;
+    justify-content: center;
+    font-size: 40px;
+} 
+
+.sobremim h2{
+    margin-top: 90px;
+    max-width: 600px;
+    font-size: 40px;
+}
+
+.sobre{
+    display: flex;
+    gap: 60px;
+}
+.sobre img{
+    width: 500px;
+}
+button{
+    margin-top: 40px;
+    font-size: 25px;
+    background-color: #ff7b00;
+    padding: 10px;
+    border: solid #c54800;
+    border-radius: 30px;
+    color: white;
+    transition: transform 0.2s ease;
+}
+
+button:hover{
+    cursor: pointer;
+    transform: scale(0.95); 
+    background-color: #bd5b00;
+    border: solid #913500;
+    color: rgb(211, 211, 211);
+    
+}
+
+.att{
+    background-color: #00db49;
+    border: solid #019733;
+}
+
+.att:hover{
+    cursor: pointer;
+    transform: scale(0.95); 
+    background-color: #00c040;
+    border: solid #02852e;
+    color: rgb(211, 211, 211);
+    
+}
+
+.botoes{
+    display: flex;
+    gap: 25px;
+    margin-top: 60px;
+}
+
+
+.sobre img {
+    width: 25%;
+    height: 35%;
+    margin-top: 100px;
+}
+
+.botoes img{
+    width: 25%;
+    height: auto;
+    margin-top: 10px;
+}
+
+.botoes button{
+    margin-top: 120px;
+    gap: 20px;
+}
+
+.rosa{
+    color:#ff1e61;
+}
